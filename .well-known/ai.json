@@ -1,9 +1,13 @@
 {
   "version": "1.0",
   "name": "Sethu Iyer",
-  "title": "Data Scientist & AI Researcher",
-  "description": "Interdisciplinary AI professional with proven experience building production-grade LLM architectures, search and retrieval systems, and RAG pipelines. Strong background in Mathematics, Search Relevance, Conversational AI, and Model Interpretability.",
+  "title": "Senior Data Scientist, AI Infrastructure at Workato",
+  "location": "Singapore",
+  "description": "Based in Singapore, originally from India. I build AI infrastructure and search systems at Workato and run ShunyaBar Labs, an independent research program in computer science and applied mathematics.",
   "expertise": [
+    "AI infrastructure",
+    "Model evaluation",
+    "Combinatorial optimization",
     "Large Language Models (LLMs)",
     "Retrieval-Augmented Generation (RAG)",
     "Model Interpretability",
@@ -14,17 +18,21 @@
     "Natural Language Processing"
   ],
   "research_focus": [
-    "Novel interpretability metrics for LLMs",
-    "Long-text coherence in language models",
-    "Episodic memory mechanisms in LLMs",
-    "Graph RAG techniques",
-    "Zero-shot learning",
-    "Model optimization and efficiency"
+    "Semantic caching and decision reuse",
+    "Measuring exploration in AI agents",
+    "Weighted MaxSAT and verifiable solutions",
+    "Permutation statistics and heat flow",
+    "Spectral methods for attention",
+    "Decision-preserving abstraction"
   ],
   "publications": [
     {
       "title": "Image captioning-based image search engine: An alternative to retrieval by metadata",
-      "authors": ["S. Iyer", "S. Chaturvedi", "T. Dash"],
+      "authors": [
+        "S. Iyer",
+        "S. Chaturvedi",
+        "T. Dash"
+      ],
       "venue": "Soft Computing for Problem Solving: SocProS 2017",
       "year": 2017,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ivR07L8AAAAJ&citation_for_view=ivR07L8AAAAJ:u5HHmVD_uO8C"
@@ -32,15 +40,98 @@
   ],
   "projects": [
     {
+      "name": "semrember",
+      "description": "Local semantic decision cache with exact lookups, similarity search and escalation.",
+      "technologies": [
+        "Crystal",
+        "TF-IDF",
+        "Embeddings"
+      ],
+      "url": "https://github.com/sethuiyer/semrember"
+    },
+    {
+      "name": "How a Shuffle Turns into Heat",
+      "description": "Interactive guide and manuscript on arithmetic peaks in permutation statistics and the heat equation on a circle.",
+      "technologies": [
+        "Python",
+        "Combinatorics",
+        "Number theory"
+      ],
+      "url": "https://github.com/sethuiyer/shuffle-to-heat"
+    },
+    {
+      "name": "SUTRA",
+      "description": "Time-bounded weighted MaxSAT solver with assignment checks and optional infeasibility certificates.",
+      "technologies": [
+        "C",
+        "MaxSAT"
+      ],
+      "url": "https://github.com/sethuiyer/sutra"
+    },
+    {
+      "name": "Tensor-to-Tenant",
+      "description": "108-week curriculum covering mathematics, inference and multi-tenant AI systems.",
+      "technologies": [
+        "Python",
+        "Machine learning systems"
+      ],
+      "url": "https://github.com/sethuiyer/tensor-to-tenant"
+    },
+    {
+      "name": "The Operator Gap",
+      "description": "Interactive notes on Weil’s positivity criterion and an open step in an approach to the Riemann hypothesis.",
+      "technologies": [
+        "Python",
+        "D3",
+        "Number theory"
+      ],
+      "url": "https://github.com/sethuiyer/operator-gap"
+    },
+    {
+      "name": "Phantom Clock",
+      "description": "An annotated essay on optical phase space and memory.",
+      "technologies": [
+        "Optics",
+        "Mathematics"
+      ],
+      "url": "https://github.com/sethuiyer/phantom-clock"
+    },
+    {
+      "name": "Attention as Constrained Spectral Regression",
+      "description": "Annotated essay on relative-position attention and spectral filtering.",
+      "technologies": [
+        "JavaScript",
+        "Machine learning"
+      ],
+      "url": "https://github.com/sethuiyer/eigen-attention"
+    },
+    {
+      "name": "Persistent Discovery Index",
+      "description": "Analysis of agent traces at multiple resolutions to compare exploration with useful discovery.",
+      "technologies": [
+        "Python",
+        "Agent evaluation"
+      ],
+      "url": "https://github.com/sethuiyer/persistent-discovery-index"
+    },
+    {
       "name": "DeydooGPT",
       "description": "AI Assistant built on fine-tuned Mistral 7B with 8000-token context handling",
-      "technologies": ["LLM", "Fine-tuning", "Python"],
+      "technologies": [
+        "LLM",
+        "Fine-tuning",
+        "Python"
+      ],
       "url": "https://github.com/sethuiyer"
     },
     {
       "name": "Clinical Diagnosis Engine",
       "description": "Medical diagnosis system using Graph RAG techniques",
-      "technologies": ["Graph RAG", "Healthcare AI", "Python"],
+      "technologies": [
+        "Graph RAG",
+        "Healthcare AI",
+        "Python"
+      ],
       "achievement": "85.83% production accuracy"
     }
   ],
@@ -62,17 +153,19 @@
     "languages": [
       "Python",
       "C/C++",
+      "Crystal",
       "Go",
       "Scala",
       "MATLAB"
     ]
   },
   "contact": {
-    "email": "sethuiyer95@gmail.com",
     "github": "https://github.com/sethuiyer",
     "huggingface": "https://huggingface.co/sethuiyer",
     "linkedin": "https://linkedin.com/in/stuehieyr",
-    "scholar": "https://scholar.google.com/citations?user=ivR07L8AAAAJ&hl=en"
+    "scholar": "https://scholar.google.com/citations?user=ivR07L8AAAAJ&hl=en",
+    "orcid": "https://orcid.org/0009-0008-5446-2856",
+    "research": "https://sethuiyer.github.io/shunyabar-labs/"
   },
-  "last_updated": "2024-03-20"
-} 
+  "last_updated": "2026-12-17"
+}

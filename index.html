@@ -4,43 +4,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sethu Iyer | Portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Sethu Iyer | AI Infrastructure &amp; Applied Mathematics</title>
+  <link rel="stylesheet" href="css/style.css?v=20261217">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <meta name="description"
-    content="Sethu Iyer's Portfolio - Data Scientist, AI Researcher, LLM Specialist, ML Engineer">
+    content="Sethu Iyer, Senior Data Scientist at Workato in Singapore. Explore my work on AI infrastructure, search, constraint solving and the mathematics of shuffling.">
   <script async defer src="https://beampipe.io/js/tracker.js" data-beampipe-domain="sethuiyer.github.io"></script>
-  <!-- Add LeetCode API script -->
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
-  <!-- Inline script for calculating experience years -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      function updateExperience() {
-        const startDate = new Date('2018-09-01');
-        const currentDate = new Date();
-
-        // Calculate total months
-        const totalMonths = (currentDate.getFullYear() - startDate.getFullYear()) * 12 +
-          (currentDate.getMonth() - startDate.getMonth());
-
-        // Calculate years and remaining months
-        const years = Math.floor(totalMonths / 12);
-        const remainingMonths = totalMonths % 12;
-
-        // Format the experience string
-        const experience = `${years}.${remainingMonths}`;
-
-        // Update the DOM
-        const experienceElement = document.getElementById('experience-years');
-        if (experienceElement) {
-          experienceElement.textContent = experience;
-        }
-      }
-
-      // Calculate experience immediately
-      updateExperience();
-    });
-  </script>
+  <link rel="canonical" href="https://sethuiyer.github.io/">
   <link rel="shortcut icon" type="image/x-icon" href="./img/title.ico">
 </head>
 
@@ -49,7 +19,7 @@
   <a href="#profile" class="skip-link">Skip to main content</a>
 
   <!-- Light Vintage Portfolio Background (matches vintage CSS palette) -->
-  <svg id="vintagePortfolioBG" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1440 1200"
+  <svg aria-hidden="true" id="vintagePortfolioBG" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1440 1200"
     preserveAspectRatio="xMidYMid slice" style="position:fixed; inset:0; z-index:-2; pointer-events:none;">
 
     <defs>
@@ -155,114 +125,133 @@
   </svg>
   <!-- Header -->
   <header class="header">
-    <div class="container nav-container">
-      <a href="#" class="logo">
-        <span class="logo-text">~</span>
-      </a>
-
-      <button class="menu-toggle" aria-label="Toggle navigation menu">
-        <i class="fas fa-bars"></i>
+    <nav class="container nav-container" aria-label="Main">
+      <a href="#profile" class="logo" aria-label="Sethu Iyer, profile"><span aria-hidden="true">~/sethuiyer</span></a>
+      <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-controls="navigation" aria-expanded="false">
+        <span aria-hidden="true">☰</span>
       </button>
 
-      <ul class="nav-menu">
-        <li class="nav-item"><a href="#profile" class="nav-link">Profile</a></li>
+      <ul class="nav-menu" id="navigation">
+        <li class="nav-item"><a href="#recent" class="nav-link">Recent work</a></li>
         <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
         <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
         <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
         <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
-        <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+        <li class="nav-item"><a href="#projects" class="nav-link">Archive</a></li>
         <li class="nav-item"><a href="#shunyabar" class="nav-link">ShunyaBar</a></li>
         <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
-    </div>
+    </nav>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1>$ cat /etc/profile</h1>
-      <span class="vintage-label">$ whoami</span>
+  <!-- Profile -->
+  <main>
+  <section id="profile" class="profile-section" aria-labelledby="profile-name">
+    <div class="container profile-header">
+      <div class="profile-identity">
+        <img src="https://avatars.githubusercontent.com/u/7423757?v=4" alt="" class="profile-img" width="120" height="120">
+        <div>
+          <p class="profile-command" aria-hidden="true">$ whoami</p>
+          <h1 id="profile-name">Sethu Iyer</h1>
+          <p class="profile-title">Senior Data Scientist, <span>AI Infrastructure</span> at&nbsp;Workato</p>
+          <p class="profile-location"><i class="fas fa-location-dot" aria-hidden="true"></i> Based in Singapore, originally from India</p>
+        </div>
+      </div>
+
+      <div class="profile-intro">
+        <p>I build search and AI systems. At <a href="https://sethuiyer.github.io/shunyabar-labs/">ShunyaBar Labs</a>, I study how much information a program can discard without changing its decision.</p>
+        <div class="profile-links">
+          <a href="https://github.com/sethuiyer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+          <a href="https://linkedin.com/in/stuehieyr"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+          <a href="https://orcid.org/0009-0008-5446-2856"><i class="fab fa-orcid" aria-hidden="true"></i> ORCID</a>
+          <a href="https://scholar.google.com/citations?user=ivR07L8AAAAJ&amp;hl=en"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Scholar</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- Profile Section -->
-  <section id="profile" class="profile-section container animated-section">
-    <div class="profile-header">
-      <img src="https://avatars.githubusercontent.com/u/7423757?v=4"
-        alt="Portrait of Sethu Iyer - Data Scientist and AI Researcher" class="profile-img"
-        loading="lazy">
-      <div class="profile-info">
-        <h2 class="profile-name">Sethu Iyer</h2>
-        <p class="profile-title">Data Scientist & AI Researcher</p>
-        <p>
-          <a href="https://github.com/sethuiyer" target="_blank"><i class="fab fa-github"></i> /usr/bin/git</a>
-          &nbsp;|&nbsp;
-          <a href="https://huggingface.co/sethuiyer" target="_blank"><i class="fas fa-rocket"></i>
-            /usr/local/huggingface</a> &nbsp;|&nbsp;
-          <a href="https://linkedin.com/in/stuehieyr" target="_blank"><i class="fab fa-linkedin"></i>
-            /var/log/professional</a> &nbsp;|&nbsp;
-          <a href="https://scholar.google.com/citations?user=ivR07L8AAAAJ&hl=en" target="_blank"><i
-              class="fas fa-graduation-cap"></i> /usr/share/scholar</a> &nbsp;|&nbsp;
-        </p>
-        <p class="mt-10">
-          <a href="https://kaggle.com/brobear1995" target="_blank"><i class="fab fa-kaggle"></i> /opt/kaggle</a>
-          &nbsp;|&nbsp;
-          <a href="https://leetcode.com/u/brobear/" target="_blank"><i class="fas fa-code"></i> /usr/bin/leetcode</a>
-          &nbsp;|&nbsp;
-          <a href="https://x.com/sureihty" target="_blank"><i class="fab fa-twitter"></i> /var/log/social</a>
-          &nbsp;|&nbsp;
-          <a href="https://www.youtube.com/@SethuIyer95" target="_blank"><i class="fab fa-youtube"></i>
-            /usr/share/videos</a> &nbsp;|&nbsp;
-          <a href="https://medium.com/@sethuiyer" target="_blank"><i class="fab fa-medium"></i> /var/www/medium</a>
-        </p>
-
-      </div>
+  <!-- Recent work stays visible even when the older project catalog is collapsed. -->
+  <section id="recent" class="container about-section" aria-labelledby="recent-title">
+    <div class="recent-heading">
+      <h2 id="recent-title" class="section-title">Recent work</h2>
+      <time datetime="2026-12-17">Updated 17 Dec 2026</time>
+    </div>
+    <div class="featured-work">
+      <article id="semrember" class="feature">
+        <div class="feature-visual recall-example">
+          <div class="recall-note">
+            <span class="example-label">Sales note</span>
+            <q>Customer records must stay in the European Union, including backups.</q>
+          </div>
+          <div class="recall-result">
+            <span class="example-label">Suggested label</span>
+            <strong>EU data residency</strong>
+          </div>
+        </div>
+        <div class="feature-body">
+          <h3>semrember</h3>
+          <p>I built this semantic decision cache in Crystal. It runs locally, finds similar requests and flags uncertain matches for review.</p>
+          <div class="work-links">
+            <a href="https://github.com/sethuiyer/semrember">View on GitHub&nbsp;<span class="outbound" aria-hidden="true">→</span></a>
+            <a href="https://github.com/sethuiyer/semrember/tree/main/examples/deal_recall">Deal Recall example&nbsp;<span class="outbound" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+      <article id="shuffle-to-heat" class="feature">
+        <div class="feature-visual heat-example">
+          <img src="img/shuffle-heat.svg" width="500" height="172"
+            alt="Three heat profiles from the paper. As heat time increases, the fine peaks smooth out and the curve flattens.">
+        </div>
+        <div class="feature-body">
+          <h3>How a Shuffle Turns into Heat</h3>
+          <p>Shuffle a numbered deck and sum the running totals before the last card. Which numbers divide that sum unusually often? Follow the pattern to the heat equation on a circle.</p>
+          <div class="work-links">
+            <a href="https://sethuiyer.github.io/shuffle-to-heat/">Interactive guide&nbsp;<span class="outbound" aria-hidden="true">→</span></a>
+            <a href="https://sethuiyer.github.io/shuffle-to-heat/arithmetic-peaks.pdf">Paper (PDF)&nbsp;<span class="outbound" aria-hidden="true">→</span></a>
+            <a href="https://github.com/sethuiyer/shuffle-to-heat">Code&nbsp;<span class="outbound" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
     </div>
 
-    <div class="vintage-card">
-      <p id="bio-text">Building production LLM, search and retrieval systems, and running an independent research program on constraint optimization and GPU-accelerated search. Open-source solvers, benchmarks and papers; math and CS from BITS Pilani.</p>
-      <p class="mt-10">
-        <span class="last-updated">
-          <i class="fas fa-clock"></i>
-          <time datetime="2026-09-15">Updated: Sep 2026</time>
-        </span>
-      </p>
+    <div class="work-list">
+      <article>
+        <h3><a href="https://github.com/sethuiyer/sutra">SUTRA&nbsp;<span class="outbound" aria-hidden="true">→</span></a></h3>
+        <p>A weighted MaxSAT solver in C. It verifies the cost of each solution it returns and can produce a proof when the hard constraints conflict.</p>
+      </article>
+      <article>
+        <h3><a href="https://sethuiyer.github.io/tensor-to-tenant/">Tensor-to-Tenant&nbsp;<span class="outbound" aria-hidden="true">→</span></a></h3>
+        <p>A 108-week AI systems curriculum that takes learners from linear algebra to building and operating a shared inference platform.</p>
+      </article>
+      <article>
+        <h3><a href="https://sethuiyer.github.io/operator-gap/">The Operator Gap&nbsp;<span class="outbound" aria-hidden="true">→</span></a></h3>
+        <p>An interactive journey from decimal permutations to Weil’s positivity criterion. I pinpoint the step that remains open in this approach to the Riemann hypothesis.</p>
+      </article>
+      <article>
+        <h3><a href="https://sethuiyer.github.io/phantom-clock/">Phantom Clock&nbsp;<span class="outbound" aria-hidden="true">→</span></a></h3>
+        <p>Can the way we label a ray of light create the illusion of a clock? An illustrated essay on optical phase space and memory.</p>
+      </article>
+      <article>
+        <h3><a href="https://sethuiyer.github.io/eigen-attention/">Attention as Constrained Spectral Regression&nbsp;<span class="outbound" aria-hidden="true">→</span></a></h3>
+        <p>On a circle, attention based on relative position acts as a filter. I explore which frequencies it can preserve and how temperature changes the result.</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/sethuiyer/persistent-discovery-index">Persistent Discovery Index&nbsp;<span class="outbound" aria-hidden="true">→</span></a></h3>
+        <p>Two agents solve the same task. One tries 20 paths, the other 2,000. This Python tool compares what each agent explored with the paths that led to the solution.</p>
+      </article>
     </div>
   </section>
 
   <!-- About Section -->
   <section id="about" class="about-section container animated-section">
-    <h2 class="section-title">About Me</h2>
-
+    <h2 class="section-title">About me</h2>
     <div class="testimonial-box">
-      <h3>Background</h3>
-      <p>Math and CS from BITS Pilani. By day I build production search and retrieval systems; independently I run <strong>ShunyaBar Labs</strong>, a one-person research program that treats combinatorial optimization as a continuous physical system rather than a discrete search problem. Five papers openly archived on Zenodo, each published alongside its solver code, datasets and verification scripts.</p>
+      <h3>From image search to AI infrastructure</h3>
+      <p>I studied mathematics and computer science at BITS Pilani, Goa. One of my first search engines wrote captions for pictures, then searched the captions to find similar images. Since then I’ve worked on medical search, enterprise retrieval and the infrastructure behind language models.</p>
     </div>
-
     <div class="testimonial-box">
-      <h3>Research Interests</h3>
-      <p>Constraint optimization as physics — continuous relaxations, phase transitions and spectral methods for Boolean satisfiability; efficient GPU-accelerated search; and LLM interpretability. The math is open source if you're curious.</p>
-    </div>
-
-  </section>
-
-  <!-- Current Focus Section -->
-  <section class="about-section container animated-section">
-    <h2 class="section-title">Current Focus</h2>
-
-    <div class="testimonial-box">
-      <h3>Active Research Areas</h3>
-      <ul style="margin-top: 15px; padding-left: 20px;">
-        <li><i class="fas fa-atom"></i> <strong>NitroSAT</strong> — Physics-informed MaxSAT solver treating SAT as Langevin flow on a prime-weighted hyperbolic manifold</li>
-        <li><i class="fas fa-fire"></i> <strong>BAHA</strong> — Branch-Aware Holonomy Annealing for detecting thermodynamic phase transitions via specific heat monitoring</li>
-        <li><i class="fas fa-database"></i> <strong>FUTCache</strong> — bounded-memory sufficient-state representation of explored geometry via approximate metric quotienting; validated on 1M traces</li>
-        <li><i class="fas fa-divide"></i> <strong>Multiplicative PINNs</strong> — Euler product gates replacing additive loss to eliminate gradient conflict in Physics-Informed Neural Networks</li>
-        <li><i class="fas fa-project-diagram"></i> <strong>Structure before Search</strong> — identifying and removing distinctions irrelevant to the target computation, so search runs on the residual space</li>
-        <li><i class="fas fa-scroll"></i> <strong>Behavioral Quotients</strong> — the unifying frame: state reduction as a quotient of histories by future indistinguishability</li>
-        <li><i class="fas fa-wave-square"></i> <strong>Arithmetic Resolvent</strong> — spectral operator theory for the Riemann Ξ-function; a self-falsifying no-go and correction result</li>
-        <li><i class="fas fa-brain"></i> Attention Entropy based interpretability metrics for LLMs</li>
-        <li><i class="fas fa-microchip"></i> TPU mixed precision fine-tuning for LLM tool selection and planning modules</li>
-      </ul>
+      <h3>Independent research</h3>
+      <p>At <a href="https://sethuiyer.github.io/shunyabar-labs/">ShunyaBar Labs</a>, I experiment with ways to make search cheaper. A cache can recognize the same request in different words. A constraint solver can skip entire branches if it can show they lead to equivalent outcomes.</p>
     </div>
   </section>
 
@@ -289,7 +278,7 @@
         <h3>Programming & Development</h3>
         <ul class="skill-list">
           <li class="skill-item"><span>Python (Advanced)</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 95%"></div></div></li>
-          <li class="skill-item"><span>C/C++, Go, Scala</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
+          <li class="skill-item"><span>C/C++, Go, Crystal, Scala</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
           <li class="skill-item"><span>SQL, CUDA, MATLAB</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 75%"></div></div></li>
           <li class="skill-item"><span>Flask, Docker</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 85%"></div></div></li>
           <li class="skill-item"><span>Svelte, Quasar</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 70%"></div></div></li>
@@ -331,20 +320,20 @@
     <h2 class="section-title">Work Experience</h2>
 
     <div class="testimonial-box">
-      <h3>Workato — Senior AI Research Engineer <span class="date-range"><time datetime="2025-05">May 2025</time> – Present</span></h3>
-      <p class="company-name"><i class="fas fa-building"></i> Bengaluru</p>
-      <p style="margin-top: 15px;">Enterprise search and relevance systems for automation workflows.</p>
-      <ul style="margin-top: 15px; padding-left: 20px;">
-        <li>Building semantic search for business queries across heterogeneous data sources</li>
-        <li>Improving retrieval accuracy for multi-entity, multi-source search scenarios</li>
-        <li>Working with LLMs for enterprise knowledge discovery</li>
-      </ul>
-      <p style="margin-top: 15px;"><strong>Stack:</strong> Python, FastAPI, OpenSearch/Lucene, Redis, PostgreSQL, embeddings</p>
+      <h3>Workato — Senior Data Scientist, AI Infrastructure <span class="date-range"><time datetime="2026-12">Dec 2026</time> – Present</span></h3>
+      <p class="company-name"><i class="fas fa-building" aria-hidden="true"></i> Singapore</p>
+      <p class="mt-15">I evaluate how the choice of language model affects the cost, speed and success rate of automated workflows.</p>
+    </div>
+
+    <div class="testimonial-box">
+      <h3>Workato — Senior AI Research Engineer <span class="date-range"><time datetime="2025-05">May 2025</time> – <time datetime="2026-11">Nov 2026</time></span></h3>
+      <p class="company-name"><i class="fas fa-building" aria-hidden="true"></i> Bengaluru, India</p>
+      <p class="mt-15">I built semantic search for enterprise automation workflows, with a focus on queries that span multiple entities and data sources. I used Python, FastAPI, OpenSearch, Lucene, Redis and PostgreSQL.</p>
     </div>
 
     <div class="testimonial-box">
       <h3>Deep Learning Researcher & Data Scientist <span class="date-range"><time datetime="2022-02">Feb 2022</time> -
-          <time datetime="present">Apr 2025</time></span></h3>
+          <time datetime="2025-04">Apr 2025</time></span></h3>
       <p class="company-name"><i class="fas fa-building"></i> Jio Platforms Ltd (Hyderabad, India)</p>
       <ul style="margin-top: 15px; padding-left: 20px;">
         <li>Developed novel interpretability metrics for LLMs to enhance transparency in decision-making</li>
@@ -414,9 +403,9 @@
 
   <!-- Education Section -->
   <section id="education" class="about-section container animated-section">
-    <h2 class="section-title">Education <button onclick="toggleSection(this, 'education-detail')" class="vintage-button" style="font-size: 0.8rem; padding: 0.25rem 0.75rem; margin-left: 1rem;"><i class="fas fa-plus"></i> Expand</button></h2>
+    <h2 class="section-title">Education <button type="button" aria-expanded="false" aria-controls="education-detail" onclick="toggleSection(this, 'education-detail')" class="vintage-button"><i class="fas fa-plus"></i> Expand</button></h2>
 
-    <div class="testimonial-box" style="background: linear-gradient(135deg, var(--primary-blue), var(--primary-pink)); color: white; border: none;">
+    <div class="testimonial-box">
       <p style="font-size: 1rem;"><i class="fas fa-graduation-cap"></i> <strong>BITS Pilani</strong> — M.Sc Math & B.E CS</p>
     </div>
 
@@ -454,10 +443,10 @@
 
   <!-- Projects Section -->
   <section id="projects" class="projects-section container animated-section">
-    <h2 class="section-title">Featured Projects <button onclick="toggleSection(this, 'projects-detail')" class="vintage-button" style="font-size: 0.8rem; padding: 0.25rem 0.75rem; margin-left: 1rem;"><i class="fas fa-plus"></i> Expand</button></h2>
+    <h2 class="section-title">Project archive <button type="button" aria-expanded="false" aria-controls="projects-detail" onclick="toggleSection(this, 'projects-detail')" class="vintage-button"><i class="fas fa-plus"></i> Expand</button></h2>
 
-    <div class="testimonial-box" style="background: linear-gradient(135deg, var(--primary-blue), var(--primary-pink)); color: white; border: none;">
-      <p style="font-size: 1rem;"><i class="fas fa-code"></i> LLMs, RAG, AutoML, Search, Optimization, and more</p>
+    <div class="testimonial-box">
+      <p style="font-size: 1rem;"><i class="fas fa-code"></i> Earlier projects in search, machine learning, optimization and education</p>
     </div>
 
     <div id="projects-detail" style="display: none;">
@@ -485,9 +474,6 @@
             <span class="project-tag">Fine-tuning</span>
             <span class="project-tag">Python</span>
           </div>
-          <a href="https://github.com/sethuiyer" target="_blank" class="mt-15 inline-block">
-            <i class="fab fa-github"></i> View DeydooGPT on GitHub
-          </a>
         </div>
       </div>
 
@@ -502,9 +488,7 @@
             <span class="project-tag">Healthcare AI</span>
             <span class="project-tag">Python</span>
           </div>
-          <a href="#" style="display: inline-block; margin-top: 15px;">
-            <i class="fas fa-lock"></i> Proprietary Project
-          </a>
+          <span class="project-status">Proprietary project</span>
         </div>
       </div>
 
@@ -519,9 +503,6 @@
             <span class="project-tag">NLP</span>
             <span class="project-tag">Python</span>
           </div>
-          <a href="https://github.com/sethuiyer" target="_blank" style="display: inline-block; margin-top: 15px;">
-            <i class="fab fa-github"></i> View on GitHub
-          </a>
         </div>
       </div>
 
@@ -554,14 +535,12 @@
             <span class="project-tag">Explainable AI</span>
             <span class="project-tag">Python</span>
           </div>
-          <a href="#" style="display: inline-block; margin-top: 15px;">
-            <i class="fas fa-lock"></i> Proprietary Project
-          </a>
+          <span class="project-status">Proprietary project</span>
         </div>
       </div>
 
       <!-- Project 6 -->
-      <div class="project-card web">
+      <div class="project-card web education">
         <div class="project-info">
           <h3 class="project-title">Keyflix</h3>
           <p class="project-desc">Educational platform with video content and intelligent recommendation system to
@@ -571,10 +550,7 @@
             <span class="project-tag">Recommendations</span>
             <span class="project-tag">JavaScript</span>
           </div>
-          <a href="https://github.com/sethuiyer/keyflix" target="_blank"
-            style="display: inline-block; margin-top: 15px;">
-            <i class="fab fa-github"></i> View on GitHub
-          </a>
+          <span class="project-status">Private project</span>
         </div>
       </div>
 
@@ -607,7 +583,7 @@
             <span class="project-tag">Numerical Methods</span>
             <span class="project-tag">MATLAB</span>
           </div>
-          <a href="https://github.com/sethuiyer" target="_blank" style="display: inline-block; margin-top: 15px;">
+          <a href="https://github.com/sethuiyer/FDE-Solver" target="_blank" style="display: inline-block; margin-top: 15px;">
             <i class="fab fa-github"></i> View on GitHub
           </a>
         </div>
@@ -624,9 +600,7 @@
             <span class="project-tag">Zero-shot Learning</span>
             <span class="project-tag">Python</span>
           </div>
-          <a href="#" style="display: inline-block; margin-top: 15px;">
-            <i class="fas fa-lock"></i> Proprietary Project
-          </a>
+          <span class="project-status">Proprietary project</span>
         </div>
       </div>
 
@@ -674,7 +648,7 @@
           <h3 class="project-title">DeydooRAG</h3>
           <p class="project-desc">A production-grade RAG pipeline using txtai for semantic search and LLM orchestration.
             Features include dynamic index management, query classification, and lightning-fast retrievals (3s search,
-            <2s retrieval). Includes real-world examples with multilingual support.</p>
+            &lt;2s retrieval). Includes real-world examples with multilingual support.</p>
               <div class="project-tags">
                 <span class="project-tag">RAG</span>
                 <span class="project-tag">Semantic Search</span>
@@ -773,9 +747,6 @@
             <span class="project-tag">SAT</span>
             <span class="project-tag">Python</span>
           </div>
-          <a href="https://github.com/sethuiyer" target="_blank" class="mt-15 inline-block">
-            <i class="fab fa-github"></i> View on GitHub
-          </a>
         </div>
       </div>
 
@@ -792,10 +763,7 @@
             <span class="project-tag">Cognitive Architecture</span>
             <span class="project-tag">Python</span>
           </div>
-          <a href="https://github.com/sethuiyer/llm-experiments/blob/main/episodic_memory.py" target="_blank"
-            class="mt-15 inline-block">
-            <i class="fab fa-github"></i> View on GitHub
-          </a>
+          <span class="project-status">Private project</span>
         </div>
       </div>
     </div>
@@ -804,32 +772,22 @@
 
   <!-- ShunyaBar Labs Section -->
   <section id="shunyabar" class="about-section container animated-section">
-    <h2 class="section-title">ShunyaBar Labs <button onclick="toggleSection(this, 'shunyabar-detail')" class="vintage-button" style="font-size: 0.8rem; padding: 0.25rem 0.75rem; margin-left: 1rem;"><i class="fas fa-plus"></i> Expand</button></h2>
+    <h2 class="section-title">ShunyaBar Labs <button type="button" aria-expanded="false" aria-controls="shunyabar-detail" onclick="toggleSection(this, 'shunyabar-detail')" class="vintage-button"><i class="fas fa-plus"></i> Expand</button></h2>
 
-    <div class="testimonial-box" style="background: linear-gradient(135deg, var(--primary-blue), var(--primary-pink)); color: white; border: none;">
-      <p style="font-size: 1rem;"><i class="fas fa-flask"></i> Physics-inspired constraint solvers. SAT as thermodynamic equilibration.</p>
+    <div class="lab-intro">
+      <p>Browse my independent research on decision-making, optimization and mathematics. Expand this section for earlier papers, solver benchmarks and verification material.</p>
+      <div class="work-links mt-15">
+        <a href="https://sethuiyer.github.io/shunyabar-labs/">Research index&nbsp;<span class="outbound" aria-hidden="true">→</span></a>
+        <a href="https://sethuiyer.github.io/shunyabar-labs/notebook.html">Notebook&nbsp;<span class="outbound" aria-hidden="true">→</span></a>
+        <a href="https://sethuiyer.github.io/docs/">Lab blog&nbsp;<span class="outbound" aria-hidden="true">→</span></a>
+        <a href="https://shunyabar.foo/">shunyabar.foo&nbsp;<span class="outbound" aria-hidden="true">→</span></a>
+      </div>
     </div>
 
     <div id="shunyabar-detail" style="display: none;">
-    <div class="testimonial-box">
-      <h3><i class="fas fa-flask"></i> Deep-Tech Research Lab</h3>
-      <p><strong>Unapologetically ambitious, practically useful, Foundational Deep-Tech research lab from
-          India.</strong></p>
-      <p style="margin-top: 15px;">
-        Computation is physics, and constraint solving is thermodynamic equilibration. ShunyaBar Labs develops
-        constraint solvers that treat Boolean satisfiability and combinatorial optimization as continuous physical
-        systems rather than discrete search problems.
-      </p>
-      <p style="margin-top: 15px;">
-        <a href="https://shunyabar.foo/" target="_blank"><i class="fas fa-external-link-alt"></i> Visit shunyabar.foo</a>
-        &nbsp;|&nbsp;
-        <a href="https://sethuiyer.github.io/docs/" target="_blank"><i class="fas fa-book-open"></i> Labs documentation</a>
-      </p>
-    </div>
-
     <!-- Unifying paper -->
     <div class="testimonial-box" style="margin-top: 20px; border-left: 4px solid var(--primary-blue);">
-      <h3><i class="fas fa-scroll"></i> Behavioral Quotients — the unifying paper</h3>
+      <h3><i aria-hidden="true" class="fas fa-scroll"></i> Behavioral Quotients — the unifying paper</h3>
       <p><em>Behavioral Quotients as a Design Principle for Computation: Geometry, Compression, and Commitment</em> — a common lens and design criterion for state reduction, stated against prior art (Myhill–Nerode, causal-state minimality, exact state aggregation, final-coalgebra universal property). The solver line is a reference implementation whose correctness results are externally verified, and every cross-regime bridge is marked as a consequence, an analogy, or a conjecture.</p>
       <p style="margin-top: 15px;">
         <a href="https://sethuiyer.github.io/behavioral-quotients/" target="_blank"><i class="fas fa-external-link-alt"></i> Read the paper</a>
@@ -840,7 +798,7 @@
 
     <!-- STOP manuscript -->
     <div class="testimonial-box" style="margin-top: 20px; border-left: 4px solid #7c3aed;">
-      <h3><i class="fas fa-infinity"></i> STOP Operators — resolution at finite scale</h3>
+      <h3><i aria-hidden="true" class="fas fa-infinity"></i> STOP Operators — resolution at finite scale</h3>
       <p><em>STOP Operators as Resolution Flows on Infinite Computational Paths.</em> An infinite path is observed at finite resolution rather than evaluated only at its limit. Geometric stopping reproduces Abel summability — the Abel parameter <em>is</em> the observer's survival probability — and the finite part of a polynomial divergent path splits into a spectral term plus an observer correction: <code>FP = ζ(−m) + 1/(m+1)</code>. Offered as a research program, not a classification: the core results are standard-analysis consequences, and the open problem is which arithmetic structures survive all fair observers.</p>
       <p style="margin-top: 15px;">
         <a href="https://sethuiyer.github.io/docs/concepts/stop-operator-manuscript/" target="_blank"><i class="fas fa-external-link-alt"></i> Read the manuscript</a>
@@ -849,7 +807,7 @@
 
     <!-- The three papers -->
     <div class="testimonial-box" style="margin-top: 20px;">
-      <h3><i class="fas fa-layer-group"></i> Three papers, one principle</h3>
+      <h3><i aria-hidden="true" class="fas fa-layer-group"></i> Three papers, one principle</h3>
       <p>These share a single design principle — <strong>distinguish what matters from what does not, at a chosen resolution</strong> — and a single evidence standard: every claim carries its tier, and each tier states what it does not license. They are not a unified theory.</p>
       <ul style="margin-top: 15px; padding-left: 20px;">
         <li style="margin-bottom: 8px;"><strong>The quotient</strong> — minimal state as histories modulo future indistinguishability. <span style="color:#666;">Design principle + partial theorems; the transfer theorem is open.</span></li>
@@ -861,7 +819,7 @@
 
     <!-- Evidence -->
     <div class="testimonial-box" style="margin-top: 20px; border-left: 4px solid var(--primary-pink);">
-      <h3><i class="fas fa-clipboard-check"></i> Evidence &amp; verification</h3>
+      <h3><i aria-hidden="true" class="fas fa-clipboard-check"></i> Evidence &amp; verification</h3>
       <p>Correctness claims ship with the material to check them: hashed instances, per-solve artifacts, and verifiers kept separate from the solver.</p>
       <ul style="margin-top: 15px; padding-left: 20px;">
         <li style="margin-bottom: 10px;"><strong>Evidence pack</strong> — 9.4 GB / 8,737 files: <code>MANIFEST.sha256</code>, 557 MB of CNF instances, per-engine result JSONs, GPU campaign results, instance generators, and two audit reports.<br>
@@ -873,7 +831,7 @@
 
     <!-- Baselines -->
     <div class="testimonial-box" style="margin-top: 20px; border-left: 4px solid #d97706;">
-      <h3><i class="fas fa-scale-balanced"></i> Baseline comparison — including where we lose</h3>
+      <h3><i aria-hidden="true" class="fas fa-scale-balanced"></i> Baseline comparison — including where we lose</h3>
       <p>Head-to-head against <strong>Kissat 4.0.4</strong>, <strong>Open-WBO 2.1</strong>, <strong>HiGHS</strong>, <strong>UWrMaxSat 2.0.6</strong> (CaDiCaL-based), <strong>Aperture</strong> (MSE&nbsp;2026 weighted-anytime champion) and <strong>EvalMaxSAT</strong> — every returned witness re-verified clause-by-clause. The result is per-family, not a blanket win:</p>
       <ul style="margin-top: 15px; padding-left: 20px;">
         <li style="margin-bottom: 8px;"><strong>Structured / planted SAT → we lose.</strong> Kissat is 5–200× faster.</li>
@@ -884,7 +842,8 @@
       <p style="margin-top: 15px;"><strong>The claim that survives is narrow:</strong> a budget-bounded, hard-constraint-preserving, monotone-improving, independently verifiable incumbent — <em>not</em> optimality, and not a proven general speedup. MaxHS remains an open baseline (CPLEX-gated).</p>
     </div>
 
-    <div class="project-grid" style="margin-top: 30px;">
+    <h3 class="archive-label">Archived research projects</h3>
+    <div class="project-grid">
       <!-- NitroSAT -->
       <div class="project-card">
         <div class="project-info">
@@ -955,9 +914,7 @@
             <span class="project-tag">GPU-accelerated</span>
             <span class="project-tag">API</span>
           </div>
-          <a href="https://shunyabar.foo/" target="_blank" class="mt-15 inline-block">
-            <i class="fas fa-external-link-alt"></i> View Navokoj
-          </a>
+          <span class="project-status">Retired project</span>
         </div>
       </div>
 
@@ -1011,7 +968,7 @@
     </div>
 
     <div class="testimonial-box" style="margin-top: 30px;">
-      <h3><i class="fas fa-book"></i> Publications (Zenodo)</h3>
+      <h3><i aria-hidden="true" class="fas fa-book"></i> Publications (Zenodo)</h3>
       <ul style="margin-top: 15px; padding-left: 20px;">
         <li style="margin-bottom: 15px;">
           <a href="https://doi.org/10.5281/zenodo.18753235" target="_blank">NitroSAT: A Physics-Informed MaxSAT Solver
@@ -1042,30 +999,26 @@
     </div>
   </section>
 
+  </main>
+
   <!-- Back to Top Button -->
   <button id="back-to-top" class="back-to-top" aria-label="Back to top">
-    <i class="fas fa-arrow-up"></i>
+    <span aria-hidden="true">↑</span>
   </button>
 
   <!-- Footer -->
-  <footer class="footer">
+  <footer id="contact" class="footer">
     <div class="container">
+      <h2>Contact &amp; profiles</h2>
       <div class="social-links">
-        <a href="https://github.com/sethuiyer" target="_blank" class="social-link">
-          <i class="fab fa-github"></i>
-        </a>
-        <a href="https://linkedin.com/in/stuehieyr" target="_blank" class="social-link">
-          <i class="fab fa-linkedin"></i>
-        </a>
-        <a href="https://x.com/sureihty" target="_blank" class="social-link">
-          <i class="fab fa-twitter"></i>
-        </a>
-        <a href="https://huggingface.co/sethuiyer" target="_blank" class="social-link">
-          <i class="fas fa-rocket"></i>
-        </a>
-        <a href="https://www.youtube.com/@SethuIyer95" target="_blank" class="social-link">
-          <i class="fab fa-youtube"></i>
-        </a>
+        <a href="https://linkedin.com/in/stuehieyr">LinkedIn</a>
+        <a href="https://github.com/sethuiyer">GitHub</a>
+        <a href="https://huggingface.co/sethuiyer">Hugging Face</a>
+        <a href="https://kaggle.com/brobear1995">Kaggle</a>
+        <a href="https://leetcode.com/u/brobear/">LeetCode</a>
+        <a href="https://x.com/sureihty">X</a>
+        <a href="https://www.youtube.com/@SethuIyer95">YouTube</a>
+        <a href="https://medium.com/@sethuiyer">Medium</a>
       </div>
 
       <p class="footer-text">© 2026 Sethu Iyer. All rights reserved. <span class="vintage-label">$ echo "Built by Sethu
@@ -1073,13 +1026,14 @@
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <script src="js/script.js?v=20261217"></script>
   <script>
     function toggleSection(btn, targetId) {
       const target = document.getElementById(targetId);
-      const summary = btn.closest('section').querySelector('.testimonial-box');
+      const summary = btn.closest('section').querySelector(':scope > .testimonial-box');
       const isHidden = target.style.display === 'none';
-      
+      btn.setAttribute('aria-expanded', String(isHidden));
+
       if (isHidden) {
         target.style.display = 'block';
         if (summary && summary.style.display !== 'none') summary.style.display = 'none';

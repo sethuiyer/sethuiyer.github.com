@@ -1,10 +1,10 @@
 # Personal Website & Portfolio
 
-The source code for Sethu Iyer's personal website and portfolio, showcasing research, projects, and professional work in AI, mathematics, and software development.
+Source for [Sethu Iyer’s portfolio](https://sethuiyer.github.io/). Based in Singapore, originally from India.
 
 ## Overview
 
-This is a GitHub Pages hosted website that serves as a comprehensive portfolio and professional presence. The site features responsive design, interactive elements, and showcases various projects and research work.
+I work on AI infrastructure at Workato and run [ShunyaBar Labs](https://sethuiyer.github.io/shunyabar-labs/). The homepage features [semrember](https://github.com/sethuiyer/semrember) and [How a Shuffle Turns into Heat](https://sethuiyer.github.io/shuffle-to-heat/).
 
 ## Features
 
@@ -31,36 +31,12 @@ This is a GitHub Pages hosted website that serves as a comprehensive portfolio a
 - **JavaScript**: Interactive functionality and dynamic content
 - **GitHub Pages**: Static site hosting and deployment
 
-## Sections
+## Updating the portfolio
 
-- **About**: Professional background and expertise
-- **Research**: Academic work and publications
-- **Projects**: Software development and research projects
-- **Contact**: Professional contact information and links
+- Edit the profile and the Recent work section in `index.html`. Keep the date and project descriptions in `.well-known/ai.json` in sync.
+- The plot in `img/shuffle-heat.svg` uses the three sets of coordinates in [heat.tex](https://github.com/sethuiyer/shuffle-to-heat/blob/main/heat.tex).
+- Run `python3 -m http.server 8000` from this directory and open [the local site](http://localhost:8000/). Check the navigation, project links and archive filters at desktop and mobile widths.
 
 ## Deployment
 
-The site is automatically deployed via GitHub Pages when changes are pushed to the main branch.
-
-```bash
-git add .
-git commit -m "Update website content"
-git push origin main
-```
-
-## Local Development
-
-To run locally:
-```bash
-# Serve the site locally
-python -m http.server 8000
-# Access at http://localhost:8000
-```
-
-## Featured Projects
-
-The portfolio highlights work in:
-- Artificial Intelligence and Machine Learning
-- Mathematical Research and Optimization
-- Software Development and Engineering
-- Academic Publications and Research 
+GitHub Pages publishes this repository from the root of `master`. The repository name ends in `.github.com` and the public site is [sethuiyer.github.io](https://sethuiyer.github.io/).
