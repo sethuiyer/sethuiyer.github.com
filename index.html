@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sethu Iyer | AI Infrastructure &amp; Applied Mathematics</title>
-  <link rel="stylesheet" href="css/style.css?v=20261217">
+  <link rel="stylesheet" href="css/style.css?v=20261217-2">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <meta name="description"
     content="Sethu Iyer, Senior Data Scientist at Workato in Singapore. Explore my work on AI infrastructure, search, constraint solving and the mathematics of shuffling.">
@@ -134,8 +134,8 @@
       <ul class="nav-menu" id="navigation">
         <li class="nav-item"><a href="#recent" class="nav-link">Recent work</a></li>
         <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-        <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
         <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+        <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
         <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
         <li class="nav-item"><a href="#projects" class="nav-link">Archive</a></li>
         <li class="nav-item"><a href="#shunyabar" class="nav-link">ShunyaBar</a></li>
@@ -178,18 +178,20 @@
     </div>
     <div class="featured-work">
       <article id="semrember" class="feature">
-        <div class="feature-visual recall-example">
-          <div class="recall-note">
-            <span class="example-label">Sales note</span>
-            <q>Customer records must stay in the European Union, including backups.</q>
+        <a class="feature-link" href="https://github.com/sethuiyer/semrember" aria-labelledby="semrember-title">
+          <div class="feature-visual recall-example">
+            <div class="recall-note">
+              <span class="example-label">Sales note</span>
+              <q>Customer records must stay in the European Union, including backups.</q>
+            </div>
+            <div class="recall-result">
+              <span class="example-label">Suggested label</span>
+              <strong>EU data residency</strong>
+            </div>
           </div>
-          <div class="recall-result">
-            <span class="example-label">Suggested label</span>
-            <strong>EU data residency</strong>
-          </div>
-        </div>
+          <h3 id="semrember-title">semrember&nbsp;<span class="outbound" aria-hidden="true">→</span></h3>
+        </a>
         <div class="feature-body">
-          <h3>semrember</h3>
           <p>I built this semantic decision cache in Crystal. It runs locally, finds similar requests and flags uncertain matches for review.</p>
           <div class="work-links">
             <a href="https://github.com/sethuiyer/semrember">View on GitHub&nbsp;<span class="outbound" aria-hidden="true">→</span></a>
@@ -198,12 +200,14 @@
         </div>
       </article>
       <article id="shuffle-to-heat" class="feature">
-        <div class="feature-visual heat-example">
-          <img src="img/shuffle-heat.svg" width="500" height="172"
-            alt="Three heat profiles from the paper. As heat time increases, the fine peaks smooth out and the curve flattens.">
-        </div>
+        <a class="feature-link" href="https://sethuiyer.github.io/shuffle-to-heat/" aria-labelledby="shuffle-to-heat-title">
+          <div class="feature-visual heat-example">
+            <img src="img/shuffle-heat.svg" width="500" height="172"
+              alt="Three heat profiles from the paper. As heat time increases, the fine peaks smooth out and the curve flattens.">
+          </div>
+          <h3 id="shuffle-to-heat-title">How a Shuffle Turns into Heat&nbsp;<span class="outbound" aria-hidden="true">→</span></h3>
+        </a>
         <div class="feature-body">
-          <h3>How a Shuffle Turns into Heat</h3>
           <p>Shuffle a numbered deck and sum the running totals before the last card. Which numbers divide that sum unusually often? Follow the pattern to the heat equation on a circle.</p>
           <div class="work-links">
             <a href="https://sethuiyer.github.io/shuffle-to-heat/">Interactive guide&nbsp;<span class="outbound" aria-hidden="true">→</span></a>
@@ -252,66 +256,6 @@
     <div class="testimonial-box">
       <h3>Independent research</h3>
       <p>At <a href="https://sethuiyer.github.io/shunyabar-labs/">ShunyaBar Labs</a>, I experiment with ways to make search cheaper. A cache can recognize the same request in different words. A constraint solver can skip entire branches if it can show they lead to equivalent outcomes.</p>
-    </div>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="skills-section container animated-section">
-    <h2 class="section-title">Skills & Expertise</h2>
-
-    <div class="skills-container">
-      <!-- AI/ML & LLMs -->
-      <div class="skill-category">
-        <h3>AI/ML & LLMs</h3>
-        <ul class="skill-list">
-          <li class="skill-item"><span>Hugging Face Transformers</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 95%"></div></div></li>
-          <li class="skill-item"><span>PEFT (LoRA, QLoRA)</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 90%"></div></div></li>
-          <li class="skill-item"><span>Retrieval-Augmented Generation</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 92%"></div></div></li>
-          <li class="skill-item"><span>Prompt Engineering</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 88%"></div></div></li>
-          <li class="skill-item"><span>Fine-tuning LLMs</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 85%"></div></div></li>
-          <li class="skill-item"><span>Computer Vision</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
-        </ul>
-      </div>
-
-      <!-- Programming & Development -->
-      <div class="skill-category">
-        <h3>Programming & Development</h3>
-        <ul class="skill-list">
-          <li class="skill-item"><span>Python (Advanced)</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 95%"></div></div></li>
-          <li class="skill-item"><span>C/C++, Go, Crystal, Scala</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
-          <li class="skill-item"><span>SQL, CUDA, MATLAB</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 75%"></div></div></li>
-          <li class="skill-item"><span>Flask, Docker</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 85%"></div></div></li>
-          <li class="skill-item"><span>Svelte, Quasar</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 70%"></div></div></li>
-          <li class="skill-item"><span>CI/CD, Linux</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
-        </ul>
-      </div>
-
-      <!-- ML Frameworks & Tools -->
-      <div class="skill-category">
-        <h3>ML Frameworks & Tools</h3>
-        <ul class="skill-list">
-          <li class="skill-item"><span>TensorFlow, PyTorch</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 92%"></div></div></li>
-          <li class="skill-item"><span>Scikit-learn, SpaCy</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 85%"></div></div></li>
-          <li class="skill-item"><span>OpenCV, XGBoost, CatBoost</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
-          <li class="skill-item"><span>ONNX Runtime</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 70%"></div></div></li>
-          <li class="skill-item"><span>GPU Acceleration (CUDA)</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 75%"></div></div></li>
-          <li class="skill-item"><span>Mixed Precision Training</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 75%"></div></div></li>
-          <li class="skill-item"><span>TPU Utilization</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 65%"></div></div></li>
-        </ul>
-      </div>
-
-      <!-- Big Data & Databases -->
-      <div class="skill-category">
-        <h3>Big Data & Databases</h3>
-        <ul class="skill-list">
-          <li class="skill-item"><span>Apache Spark</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 75%"></div></div></li>
-          <li class="skill-item"><span>Elasticsearch</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 85%"></div></div></li>
-          <li class="skill-item"><span>Redis</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
-          <li class="skill-item"><span>MongoDB</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 75%"></div></div></li>
-          <li class="skill-item"><span>PostgreSQL</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
-        </ul>
-      </div>
-
     </div>
   </section>
 
@@ -401,6 +345,66 @@
     </div>
   </section>
 
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section container animated-section">
+    <h2 class="section-title">Skills & Expertise</h2>
+
+    <div class="skills-container">
+      <!-- AI/ML & LLMs -->
+      <div class="skill-category">
+        <h3>AI/ML & LLMs</h3>
+        <ul class="skill-list">
+          <li class="skill-item"><span>Hugging Face Transformers</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 95%"></div></div></li>
+          <li class="skill-item"><span>PEFT (LoRA, QLoRA)</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 90%"></div></div></li>
+          <li class="skill-item"><span>Retrieval-Augmented Generation</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 92%"></div></div></li>
+          <li class="skill-item"><span>Prompt Engineering</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 88%"></div></div></li>
+          <li class="skill-item"><span>Fine-tuning LLMs</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 85%"></div></div></li>
+          <li class="skill-item"><span>Computer Vision</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
+        </ul>
+      </div>
+
+      <!-- Programming & Development -->
+      <div class="skill-category">
+        <h3>Programming & Development</h3>
+        <ul class="skill-list">
+          <li class="skill-item"><span>Python (Advanced)</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 95%"></div></div></li>
+          <li class="skill-item"><span>C/C++, Go, Crystal, Scala</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
+          <li class="skill-item"><span>SQL, CUDA, MATLAB</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 75%"></div></div></li>
+          <li class="skill-item"><span>Flask, Docker</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 85%"></div></div></li>
+          <li class="skill-item"><span>Svelte, Quasar</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 70%"></div></div></li>
+          <li class="skill-item"><span>CI/CD, Linux</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
+        </ul>
+      </div>
+
+      <!-- ML Frameworks & Tools -->
+      <div class="skill-category">
+        <h3>ML Frameworks & Tools</h3>
+        <ul class="skill-list">
+          <li class="skill-item"><span>TensorFlow, PyTorch</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 92%"></div></div></li>
+          <li class="skill-item"><span>Scikit-learn, SpaCy</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 85%"></div></div></li>
+          <li class="skill-item"><span>OpenCV, XGBoost, CatBoost</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
+          <li class="skill-item"><span>ONNX Runtime</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 70%"></div></div></li>
+          <li class="skill-item"><span>GPU Acceleration (CUDA)</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 75%"></div></div></li>
+          <li class="skill-item"><span>Mixed Precision Training</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 75%"></div></div></li>
+          <li class="skill-item"><span>TPU Utilization</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 65%"></div></div></li>
+        </ul>
+      </div>
+
+      <!-- Big Data & Databases -->
+      <div class="skill-category">
+        <h3>Big Data & Databases</h3>
+        <ul class="skill-list">
+          <li class="skill-item"><span>Apache Spark</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 75%"></div></div></li>
+          <li class="skill-item"><span>Elasticsearch</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 85%"></div></div></li>
+          <li class="skill-item"><span>Redis</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
+          <li class="skill-item"><span>MongoDB</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 75%"></div></div></li>
+          <li class="skill-item"><span>PostgreSQL</span><div class="skill-progress"><div class="skill-progress-bar" style="width: 80%"></div></div></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
   <!-- Education Section -->
   <section id="education" class="about-section container animated-section">
     <h2 class="section-title">Education <button type="button" aria-expanded="false" aria-controls="education-detail" onclick="toggleSection(this, 'education-detail')" class="vintage-button"><i class="fas fa-plus"></i> Expand</button></h2>
@@ -442,24 +446,24 @@
   </section>
 
   <!-- Projects Section -->
-  <section id="projects" class="projects-section container animated-section">
-    <h2 class="section-title">Project archive <button type="button" aria-expanded="false" aria-controls="projects-detail" onclick="toggleSection(this, 'projects-detail')" class="vintage-button"><i class="fas fa-plus"></i> Expand</button></h2>
+  <section id="projects" class="projects-section container">
+    <h2 class="section-title">Project archive <button type="button" aria-expanded="false" aria-controls="projects-detail" class="vintage-button"><i class="fas fa-plus"></i> Expand</button></h2>
 
     <div class="testimonial-box">
       <p style="font-size: 1rem;"><i class="fas fa-code"></i> Earlier projects in search, machine learning, optimization and education</p>
     </div>
 
     <div id="projects-detail" style="display: none;">
-    <div class="filter-container mb-20">
-      <button class="vintage-button filter-btn active" data-filter="all">All</button>
-      <button class="vintage-button filter-btn" data-filter="llm">LLM</button>
-      <button class="vintage-button filter-btn" data-filter="ai">AI/ML</button>
-      <button class="vintage-button filter-btn" data-filter="search">Search</button>
-      <button class="vintage-button filter-btn" data-filter="optimization">Optimization</button>
-      <button class="vintage-button filter-btn" data-filter="web">Web Dev</button>
-      <button class="vintage-button filter-btn" data-filter="memory">Memory Systems</button>
-      <button class="vintage-button filter-btn" data-filter="quantum">Quantum Computing</button>
-      <button class="vintage-button filter-btn" data-filter="education">Education</button>
+    <div class="filter-container mb-20" role="group" aria-label="Filter projects">
+      <button type="button" class="filter-btn active" data-filter="all">All</button>
+      <button type="button" class="filter-btn" data-filter="llm">LLM</button>
+      <button type="button" class="filter-btn" data-filter="ai">AI/ML</button>
+      <button type="button" class="filter-btn" data-filter="search">Search</button>
+      <button type="button" class="filter-btn" data-filter="optimization">Optimization</button>
+      <button type="button" class="filter-btn" data-filter="web">Web Dev</button>
+      <button type="button" class="filter-btn" data-filter="memory">Memory Systems</button>
+      <button type="button" class="filter-btn" data-filter="quantum">Quantum Computing</button>
+      <button type="button" class="filter-btn" data-filter="education">Education</button>
     </div>
 
     <div class="project-grid">
@@ -1026,7 +1030,7 @@
     </div>
   </footer>
 
-  <script src="js/script.js?v=20261217"></script>
+  <script src="js/script.js?v=20261217-2"></script>
   <script>
     function toggleSection(btn, targetId) {
       const target = document.getElementById(targetId);

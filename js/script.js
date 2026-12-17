@@ -1,24 +1,57 @@
 // Vintage-inspired Portfolio JavaScript for Sethu Iyer
 
 document.addEventListener('DOMContentLoaded', () => {
-  // Project filter functionality
-  const filterButtons = document.querySelectorAll('.filter-btn');
-  const projectCards = document.querySelectorAll('#projects .project-card');
+  // The archive opens only for #projects or #projects/<category>.
+  const archive = document.getElementById('projects');
+  const archiveToggle = archive.querySelector('[aria-controls="projects-detail"]');
+  const filterButtons = [...archive.querySelectorAll('.filter-btn')];
+  const projectCards = archive.querySelectorAll('.project-card');
+  const archiveIsOpen = () => archiveToggle.getAttribute('aria-expanded') === 'true';
+  const archiveHash = filter => filter === 'all' ? '#projects' : '#projects/' + filter;
+
+  function selectFilter(filter) {
+    filterButtons.forEach(button => {
+      const selected = button.dataset.filter === filter;
+      button.classList.toggle('active', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    });
+    projectCards.forEach(card => {
+      card.style.display = filter === 'all' || card.classList.contains(filter) ? '' : 'none';
+    });
+  }
+
+  function syncArchive() {
+    const match = location.hash.match(/^#projects(?:\/(.*))?$/);
+    if (archiveIsOpen() !== Boolean(match)) toggleSection(archiveToggle, 'projects-detail');
+    if (!match) return;
+
+    const filter = filterButtons.find(button => button.dataset.filter === match[1])?.dataset.filter || 'all';
+    if (location.hash !== archiveHash(filter)) history.replaceState(null, '', archiveHash(filter));
+    selectFilter(filter);
+    archive.scrollIntoView();
+  }
+
+  archiveToggle.addEventListener('click', () => {
+    if (archiveIsOpen()) {
+      history.replaceState(null, '', location.pathname + location.search);
+      syncArchive();
+    } else {
+      location.hash = 'projects';
+    }
+  });
 
   filterButtons.forEach(button => {
-    button.setAttribute('aria-pressed', String(button.classList.contains('active')));
     button.addEventListener('click', () => {
-      filterButtons.forEach(btn => {
-        btn.classList.toggle('active', btn === button);
-        btn.setAttribute('aria-pressed', String(btn === button));
-      });
-
       const filter = button.dataset.filter;
-      projectCards.forEach(card => {
-        card.style.display = filter === 'all' || card.classList.contains(filter) ? '' : 'none';
-      });
+      const hash = archiveHash(filter);
+      if (location.hash === hash) return;
+      // Keep the tapped button in place while making the selection shareable.
+      history.pushState(null, '', hash);
+      selectFilter(filter);
     });
   });
+  window.addEventListener('hashchange', syncArchive);
+  syncArchive();
 
   // Easter egg - vintage sound on logo click
   const logo = document.querySelector('.logo');
